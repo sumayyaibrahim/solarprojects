@@ -1,0 +1,513 @@
+{
+  "signupdetails": [
+    {
+      "name": "sumayya",
+      "emailid": " isumayya3@gmail.com",
+      "dateofbirth": "27/05/1998",
+      "password": "1234",
+      "id": 1
+    },
+    {
+      "name": "achu",
+      "emailid": " achu@gmail.com",
+      "dateofbirth": "3/7/2023",
+      "password": "2468",
+      "id": 2
+    },
+    {
+      "name": "hh",
+      "emailid": "jj",
+      "dateofbirth": "kk",
+      "password": "ll",
+      "id": 3
+    },
+    {
+      "name": "salman",
+      "emailid": "i",
+      "dateofbirth": "ih",
+      "password": "1234",
+      "id": 4
+    },
+    {
+      "name": "safvan",
+      "emailid": "k",
+      "dateofbirth": "jbhj",
+      "password": "123",
+      "id": 5
+    }
+  ],
+  "projectdata": [
+    {
+      "customer_name": "something",
+      "amount": "5",
+      "note": "yes ",
+      "userId": "2",
+      "tasks": [
+        {
+          "name": "call customer and share broshure",
+          "status": true,
+          "review": "",
+          "id": 1
+        },
+        {
+          "name": "collect work confirm agrement",
+          "status": true,
+          "review": "",
+          "id": 2
+        },
+        {
+          "name": "set probable date",
+          "status": true,
+          "review": "",
+          "id": 3
+        },
+        {
+          "name": "arrange workers",
+          "status": true,
+          "review": "",
+          "id": 4
+        },
+        {
+          "name": "check work status",
+          "status": true,
+          "review": "",
+          "id": 5
+        },
+        {
+          "name": "share payment deatails",
+          "status": true,
+          "review": "",
+          "id": 6
+        },
+        {
+          "name": "completed work procedures and payment remainings",
+          "status": true,
+          "review": "",
+          "id": 7
+        },
+        {
+          "name": "share follow up deatails and collect review",
+          "status": true,
+          "review": "",
+          "id": 8
+        }
+      ],
+      "id": 6
+    },
+    {
+      "customer_name": "nayana",
+      "amount": "3",
+      "note": "nothing",
+      "userId": "4",
+      "tasks": [
+        {
+          "name": "call customer and share broshure",
+          "status": true,
+          "review": "",
+          "id": 1
+        },
+        {
+          "name": "collect work confirm agrement",
+          "status": true,
+          "review": "",
+          "id": 2
+        },
+        {
+          "name": "set probable date",
+          "status": true,
+          "review": "",
+          "id": 3
+        },
+        {
+          "name": "arrange workers",
+          "status": true,
+          "review": "",
+          "id": 4
+        },
+        {
+          "name": "check work status",
+          "status": false,
+          "review": "",
+          "id": 5
+        },
+        {
+          "name": "share payment deatails",
+          "status": false,
+          "review": "",
+          "id": 6
+        },
+        {
+          "name": "completed work procedures and payment remainings",
+          "status": false,
+          "review": "",
+          "id": 7
+        },
+        {
+          "name": "share follow up deatails and collect review",
+          "status": false,
+          "review": "",
+          "id": 8
+        }
+      ],
+      "id": 7
+    },
+    {
+      "customer_name": "sss",
+      "amount": "",
+      "note": "",
+      "userId": "1",
+      "tasks": [],
+      "completed": "false",
+      "id": 8
+    },
+    {
+      "customer_name": "check",
+      "amount": "4",
+      "note": "1234",
+      "userId": "1",
+      "tasks": [],
+      "id": 9
+    },
+    {
+      "customer_name": "ss",
+      "amount": "2",
+      "note": "dfds",
+      "userId": "1",
+      "tasks": [],
+      "id": 10
+    },
+    {
+      "customer_name": "ss",
+      "amount": "2",
+      "note": "dfds",
+      "userId": "1",
+      "tasks": [],
+      "id": 11
+    },
+    {
+      "customer_name": "hello",
+      "amount": "4",
+      "note": "1234",
+      "userId": "1",
+      "tasks": [],
+      "id": 12
+    },
+    {
+      "customer_name": "one",
+      "amount": "3",
+      "note": "uiughj",
+      "userId": "1",
+      "tasks": [],
+      "id": 13
+    },
+    {
+      "customer_name": "sumayya",
+      "amount": "4",
+      "note": "4tregr",
+      "userId": "1",
+      "tasks": [],
+      "id": 14
+    },
+    {
+      "customer_name": "how",
+      "amount": "7",
+      "note": "adhani ",
+      "userId": "1",
+      "tasks": [],
+      "id": 15
+    },
+    {
+      "customer_name": "kjh",
+      "amount": "7",
+      "note": "khjk",
+      "userId": "5",
+      "tasks": [],
+      "id": 16
+    },
+    {
+      "customer_name": "sss",
+      "amount": "4",
+      "note": "erger",
+      "userId": "5",
+      "tasks": [
+        {
+          "name": "call customer and share broshure",
+          "status": true,
+          "review": "",
+          "id": 1
+        },
+        {
+          "name": "collect work confirm agrement",
+          "status": true,
+          "review": "",
+          "id": 2
+        },
+        {
+          "name": "set probable date",
+          "status": true,
+          "review": "",
+          "id": 3
+        },
+        {
+          "name": "arrange workers",
+          "status": true,
+          "review": "",
+          "id": 4
+        },
+        {
+          "name": "check work status",
+          "status": true,
+          "review": "",
+          "id": 5
+        },
+        {
+          "name": "share payment deatails",
+          "status": true,
+          "review": "",
+          "id": 6
+        },
+        {
+          "name": "completed work procedures and payment remainings",
+          "status": true,
+          "review": "",
+          "id": 7
+        },
+        {
+          "name": "share follow up deatails and collect review",
+          "status": true,
+          "review": "",
+          "id": 8
+        }
+      ],
+      "id": 18
+    },
+    {
+      "customer_name": "hhh",
+      "amount": "0",
+      "note": "efwf",
+      "userId": "1",
+      "tasks": [
+        {
+          "name": "call customer and share broshure",
+          "status": true,
+          "review": "",
+          "id": 1
+        },
+        {
+          "name": "collect work confirm agrement",
+          "status": true,
+          "review": "",
+          "id": 2
+        },
+        {
+          "name": "set probable date",
+          "status": true,
+          "review": "",
+          "id": 3
+        },
+        {
+          "name": "arrange workers",
+          "status": true,
+          "review": "",
+          "id": 4
+        },
+        {
+          "name": "check work status",
+          "status": true,
+          "review": "",
+          "id": 5
+        },
+        {
+          "name": "share payment deatails",
+          "status": true,
+          "review": "",
+          "id": 6
+        },
+        {
+          "name": "completed work procedures and payment remainings",
+          "status": true,
+          "review": "",
+          "id": 7
+        },
+        {
+          "name": "share follow up deatails and collect review",
+          "status": true,
+          "review": "",
+          "id": 8
+        }
+      ],
+      "id": 19
+    },
+    {
+      "customer_name": "sumayya",
+      "amount": "7",
+      "note": "jgkkbk",
+      "userId": "1",
+      "tasks": [
+        {
+          "name": "call customer and share broshure",
+          "status": false,
+          "review": "",
+          "id": 1
+        },
+        {
+          "name": "collect work confirm agrement",
+          "status": true,
+          "review": "",
+          "id": 2
+        },
+        {
+          "name": "set probable date",
+          "status": true,
+          "review": "",
+          "id": 3
+        },
+        {
+          "name": "arrange workers",
+          "status": false,
+          "review": "",
+          "id": 4
+        },
+        {
+          "name": "check work status",
+          "status": false,
+          "review": "",
+          "id": 5
+        },
+        {
+          "name": "share payment deatails",
+          "status": false,
+          "review": "",
+          "id": 6
+        },
+        {
+          "name": "completed work procedures and payment remainings",
+          "status": false,
+          "review": "",
+          "id": 7
+        },
+        {
+          "name": "share follow up deatails and collect review",
+          "status": false,
+          "review": "",
+          "id": 8
+        }
+      ],
+      "id": 20
+    },
+    {
+      "customer_name": "janshar",
+      "amount": "5",
+      "note": "al sithar kadathoor po thazhava",
+      "userId": "1",
+      "tasks": [
+        {
+          "name": "call customer and share broshure",
+          "status": false,
+          "review": "",
+          "id": 1
+        },
+        {
+          "name": "collect work confirm agrement",
+          "status": false,
+          "review": "",
+          "id": 2
+        },
+        {
+          "name": "set probable date",
+          "status": false,
+          "review": "",
+          "id": 3
+        },
+        {
+          "name": "arrange workers",
+          "status": false,
+          "review": "",
+          "id": 4
+        },
+        {
+          "name": "check work status",
+          "status": false,
+          "review": "",
+          "id": 5
+        },
+        {
+          "name": "share payment deatails",
+          "status": false,
+          "review": "",
+          "id": 6
+        },
+        {
+          "name": "completed work procedures and payment remainings",
+          "status": false,
+          "review": "",
+          "id": 7
+        },
+        {
+          "name": "share follow up deatails and collect review",
+          "status": false,
+          "review": "",
+          "id": 8
+        }
+      ],
+      "id": 21
+    },
+    {
+      "customer_name": "achu",
+      "amount": "3",
+      "note": "al sithar",
+      "userId": "1",
+      "tasks": [
+        {
+          "name": "call customer and share broshure",
+          "status": false,
+          "review": "",
+          "id": 1
+        },
+        {
+          "name": "collect work confirm agrement",
+          "status": false,
+          "review": "",
+          "id": 2
+        },
+        {
+          "name": "set probable date",
+          "status": false,
+          "review": "",
+          "id": 3
+        },
+        {
+          "name": "arrange workers",
+          "status": false,
+          "review": "",
+          "id": 4
+        },
+        {
+          "name": "check work status",
+          "status": false,
+          "review": "",
+          "id": 5
+        },
+        {
+          "name": "share payment deatails",
+          "status": false,
+          "review": "",
+          "id": 6
+        },
+        {
+          "name": "completed work procedures and payment remainings",
+          "status": false,
+          "review": "",
+          "id": 7
+        },
+        {
+          "name": "share follow up deatails and collect review",
+          "status": false,
+          "review": "",
+          "id": 8
+        }
+      ],
+      "id": 22
+    }
+  ]
+}
